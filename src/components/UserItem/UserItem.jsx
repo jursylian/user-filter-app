@@ -1,0 +1,6 @@
+import React from "react";
+import styles from "../UserItem/UserItem.module.css";
+
+export const UserItem = ({ user }) => {
+  return <li className={styles.userItem}>{user.name}</li>;
+};

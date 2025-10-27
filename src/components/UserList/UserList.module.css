@@ -1,0 +1,9 @@
+.userList {
+  width: 60%;
+  margin: 0 auto;
+  padding: 0;
+}
+.noResults {
+  text-align: center;
+  color: #888;
+}
